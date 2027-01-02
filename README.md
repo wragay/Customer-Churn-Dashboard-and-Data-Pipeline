@@ -1,2 +1,2 @@
 # Customer-Churn-Dashboard-and-Data-Pipeline
-This project builds a customer churn dashboard that starts from raw subscription and support data, transforms it into a clean, enriched dataset, and then summarizes churn, spend, and customer value through pivot-style analyses.
+This project builds a customer churn dashboard that starts from raw subscription and support data, transforms it into a clean, enriched dataset, and then summarizes churn, spending, and customer value through PivotTable analyses. The dataset is synthetically generated for educational and portfolio purposes and does not represent real customers or business records.
